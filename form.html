@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>hotel booking form</title>
+</head>
+<body>
+    <h1> Welcome , <span style="color: red;"> Hotel Booking Form</span></h1>
+
+    <label>fullName</label><br>
+    <input type="text" name="fullname" placeholder="enter your name" required><br><br>
+
+     <label>phone</label><br>
+    <input type="tel" name="phone" placeholder="enter your phone number" required><br><br>
+
+     <label>email</label><br>
+    <input type="text" name="email" placeholder="enter your email" required><br><br>
+
+     <label>guest</label><br>
+    <input type="number" name="guest"  required><br><br>
+     
+    <label>Gender :</label><br>
+    <input type="radio"   required>Male
+     <input type="radio" name="gender" value="female " required>Female
+      <input type="radio" name="gender" value="other" required>Other<br><br>
+
+     <label>room type</label><br>
+    <select>
+        <option value="single"> single</option>
+        <option value="double"> double</option>
+        <option value="triple"> triple</option>
+        <option value="delux"> delux</option>
+    </select><br><br>
+
+     <label>special request</label><br>
+    <textarea type="request"   row="8" col="18" placeholder="write your message"    required></textarea><br><br>
+    
+    <button type="submit">book now</button><br>
+   <button type="reset">reset</button>
+
+</body>
+</html>
